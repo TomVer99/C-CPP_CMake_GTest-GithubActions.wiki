@@ -6,7 +6,7 @@ _Please keep in mind that the information described here is only meant to get yo
 
 ## Pages
 
-* Requirements
+* [Requirements](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/Requirements)
 * Files included
   * README
   * LICENSE
