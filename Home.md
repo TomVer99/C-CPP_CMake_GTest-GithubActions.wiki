@@ -1,0 +1,19 @@
+# Welcome to the `C-CPP_CMake_GTest-GithubActions` wiki!
+
+This wiki will go into more depth regarding things that are included in the template.
+
+_Please keep in mind that the information described here is only meant to get you started, and not meant to be advanced._
+
+## Pages
+
+* Requirements
+* Files included
+  * README
+  * LICENSE
+  * CI
+  * Code-Hygiene
+  * .gitignore
+* How to use CMake
+  * Files
+  * Running / Testing
+* How to use GTest
