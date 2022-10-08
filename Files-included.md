@@ -86,3 +86,5 @@ Rules on what to check for and what to ignore are defined in `.linelint.yml`. Cu
 * ./build/*
 
 ## .gitignore
+
+A template .gitignore is provided in the template for C/C++ projects. However, this file may not be suitable for your project. If you need certain files to be tracked that are included in the file, remove them as you see fit. The same goes for files that you do not want to be tracked.
