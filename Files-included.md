@@ -76,7 +76,14 @@ If your project is only supposed to support one platform, you should delete that
 
 ### Code-Hygiene.yml
 
-This file does not run any code, but it checks if the files are
+This file does not run any code, but it checks if the files end with an empty new line. If you do not wish to have this check run, you can remove this file and the `.linelint.yml` file located in the main repo folder.
+
+Rules on what to check for and what to ignore are defined in `.linelint.yml`. Currently, the following files/folder are *excluded* from checks.
+
+* README.md
+* .gitignore
+* LICENSE
+* ./build/*
 
 ## Code-Hygiene
 ## .gitignore
