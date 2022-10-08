@@ -85,5 +85,4 @@ Rules on what to check for and what to ignore are defined in `.linelint.yml`. Cu
 * LICENSE
 * ./build/*
 
-## Code-Hygiene
 ## .gitignore
