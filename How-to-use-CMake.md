@@ -77,6 +77,39 @@ Removing files is as simple as the [existing directories](https://github.com/Tom
 
 ### Changing program names
 
+The template has 2 build targets. Each build target's name is derived from the name given by the user. This is done by postfixing the name given by the user with either `_Run` or `_Test`.
+
+To change the name you need to edit the root `CMakeLists.txt`. Here you can find the following line:
+
+```CMake
+set(ProjectName CHANGE_ME)
+```
+
+`CHANGE_ME` is where you can set your project name.
+
+For example, you want to set the project name to 'HelloWorld':
+
+```CMake
+set(ProjectName HelloWorld)
+```
+
+Do keep in mind that spaces are not allowed. So 'Hello World' is not a valid project name.
+
+#### Changing target names
+
+Below the above-mentioned line, there are two more lines.
+
+```CMake
+set(ProjectRunName ${ProjectName}_Run)
+set(ProjectTestName ${ProjectName}_Test)
+```
+
+These two lines generate the target names for either the program executable or the test executable. To change the target name you can change the second argument.
+
+If you do not want your target names to be named after your project name, you can remove `${ProjectName}` and replace it with your own constant.
+
+If you want to change the postfix, you can edit anything after `${ProjectName}`. Do not have both set to the same value. 
+
 ### Building
 
 #### Command line
