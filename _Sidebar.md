@@ -7,5 +7,5 @@
   * [.gitignore](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/Files-included#gitignore)
 * [How to use CMake](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-CMake)
   * [Files](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-CMake#files)
-  * Running / Testing
+  * [Running / Testing](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-CMake#running--testing)
 * How to use GTest
