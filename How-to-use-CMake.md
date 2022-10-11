@@ -150,3 +150,27 @@ ctest
 ```
 
 #### VSCode
+
+If CMake tools does not give you a prompt to configure the project upon opening it, you can configure it manually (standard key binds):
+
+```console
+Ctrl + Shift + P
+```
+
+```console
+>cmake: Configure
+```
+
+CMake might prompt you to select a compiler when doing this. Select the compiler you wish to use.
+
+After this building is simple.
+
+![image](https://user-images.githubusercontent.com/66320357/195058240-061c751d-baf7-46af-aa9a-9e7124ab8f45.png)
+
+In the above image you can see the 3 buttons you will use (in the UI they are also situated next to each other).
+
+The middle one allows you to set the build target (NAME_Run or NAME_Test).
+
+The left one allows you to build and run the target you selected.
+
+The right one allows you to quickly run tests (GTests).
