@@ -8,4 +8,4 @@
 * [How to use CMake](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-CMake)
   * [Files](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-CMake#files)
   * [Running / Testing](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-CMake#running--testing)
-* How to use GTest
+* [How to use GTest](https://github.com/TomVer99/C-CPP_CMake_GTest-GithubActions/wiki/How-to-use-GTest)
