@@ -134,7 +134,7 @@ If you want to run your program as an executable, do the step described below, o
 
 Build the specified target with the specified config (Debug or Release).
 
-_Note: `cd ./build/ can be run before the command below. and in that case '--build ./build/' can be left out. (not tested)`_
+_Note: `cd ./build/` can be run before the command below. and in that case `--build ./build/` can be left out. (not tested)_
 
 _Note: keep the config/build type the same across the previous command and this command._
 
