@@ -66,7 +66,7 @@ Within each method, you can whatever logic you want.
 namespace
 {
 
-class FixtureClassName : public ::testing::Test
+class TestGroupName : public ::testing::Test
 {
 protected:
   virtual void SetUp()
@@ -78,7 +78,7 @@ protected:
   }
 };
 
-TEST(TestGroupName, TestName)
+TEST_F(TestGroupName, TestName)
 {
   ASSERT_EQ(1, 1);
 }
